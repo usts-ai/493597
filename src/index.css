@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap');
+
+:root {
+  --jiran-navy: #0b1f33;
+  --jiran-turquoise: #40e0d0;
+  --jiran-sky: #00bfff;
+  --jiran-sand: #deb887;
+  --jiran-orange: #ffa500;
+  --jiran-mint: #92fe9d;
+  --jiran-bg: #f3fafc;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--jiran-bg);
+  color: var(--jiran-navy);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

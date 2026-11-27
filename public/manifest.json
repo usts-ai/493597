@@ -1,0 +1,9 @@
+{
+  "short_name": "Jiran",
+  "name": "Jiran — Voisins d'Algérie",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0B1F33",
+  "background_color": "#F3FAFC"
+}
